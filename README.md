@@ -9,7 +9,6 @@ Personal GitHub profile and index of selected work.
 - [Tejas Dixit portfolio](https://github.com/PANDATD/tejasdixit)
 - [Learning Lab](https://github.com/PANDATD/learning-lab)
 - [Hostel Management](https://github.com/PANDATD/DES-Hostel-Mangment-)
-- [SAJ Digital Nexus](https://github.com/PANDATD/saj-digital-nexus)
 - [VAYUVEG Newsletter Platform](https://github.com/PANDATD/vayuveg-newsletter-platform)
 
 ## Focus
